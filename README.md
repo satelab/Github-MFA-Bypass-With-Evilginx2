@@ -51,9 +51,8 @@ sudo evilginx2 -developer
 
 <img width="953" height="476" alt="image" src="https://github.com/user-attachments/assets/110bd3f1-da2c-4d3f-bac9-0f40621e7bce" />
 
-```
 
-&gt; *Terminal window showing framework launch in developer mode.* *(Insert screenshot showing terminal output after starting developer mode)*
+&gt; *Terminal window showing framework launch in developer mode.* 
 <img width="953" height="477" alt="image" src="https://github.com/user-attachments/assets/436a1154-68f8-46a8-bdc9-1cb8ac2fdef9" />
 
 
@@ -75,6 +74,8 @@ Bind the target profile (`github`) to the configured domain and enable the profi
 phishlet hostname github login-account.com
 phishlet enable github
 phishlet get-hosts github
+
+```
 <img width="953" height="477" alt="image" src="https://github.com/user-attachments/assets/b79a8e8f-6b50-47f3-b57b-c9f4f92a0776" />
 
 
