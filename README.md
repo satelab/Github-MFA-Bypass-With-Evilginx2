@@ -115,7 +115,14 @@ lures get-url 0
 2. If prompted by local SSL certificate warnings, click **Advanced** \-&gt; **Proceed to Site**.
 3. Target enters primary credentials (username and password) and completes the 2FA/OTP prompt.
 
-&gt; 📷 **Screenshot Placeholder 3**: *Target user entering GitHub authentication details on proxied login page.*
+&gt; *Target user entering GitHub authentication details on proxied login page.*
+
+<img width="956" height="426" alt="image" src="https://github.com/user-attachments/assets/49cc272f-d38e-46b5-acb8-48393b528ce6" />
+
+<img width="947" height="426" alt="image" src="https://github.com/user-attachments/assets/71fede52-19be-4c41-a9d9-20a903bec946" />
+
+<img width="953" height="419" alt="image" src="https://github.com/user-attachments/assets/52045dce-8b5d-4d12-995b-f6dea8a2e66e" />
+
 
 ---
 
@@ -133,6 +140,8 @@ sessions
 ```
 
 &gt; 📷 **Screenshot Placeholder 4**: *Terminal output displaying captured sessions with Session ID and captured tokens.*
+
+
 
 ### Step 2: Extract Cookie Payload
 
