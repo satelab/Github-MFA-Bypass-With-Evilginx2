@@ -227,7 +227,7 @@ To protect organizational accounts against AiTM session proxy attacks, implement
 | **Session Replay**   | Cookie Editor -&gt; Import          | Import session tokens to verify bypass       |
 
 
-##Summary: 
+###Summary: 
 
 GitHub MFA Session Capture & Security Analysis
 This document is a technical lab guide demonstrating how OTP-based MFA can be bypassed via an Adversary-in-the-Middle (AiTM) reverse proxy — and why origin-bound authentication (FIDO2/WebAuthn) is the real defense.
@@ -246,7 +246,7 @@ Section	Content
 Core takeaway
 The attack chain is: proxy the login page → victim authenticates (password + OTP) → proxy captures the post-auth session cookie → cookie replay grants access. The OTP is never "cracked" — it's simply relayed in real time. The only robust mitigation is origin-bound cryptographic authentication (FIDO2/WebAuthn), because a proxy cannot forge a signature bound to the legitimate domain.
 
-##⚠️ Important caveat
+###⚠️ Important caveat
 Despite the "educational/lab" framing, this is a step-by-step phishing playbook: it names evilginx2 (a credential-harvesting proxy), instructs on registering a lookalike domain, luring a victim to a fake GitHub login, harvesting their session cookies, and replaying them to hijack the account. That is the exact mechanics of real-world account takeover.
 
 Legally, doing this against anyone without explicit written authorization violates the CFAA (US), Nigeria's Cybercrimes Act 2015, the UK Computer Misuse Act, and equivalents worldwide.
